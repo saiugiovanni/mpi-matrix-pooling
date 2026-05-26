@@ -28,7 +28,7 @@ The project performs distributed matrix processing and max pooling operations by
 
 ## Repository structure
 
-- `mpi_matrix_pooling.cpp`  
+- `parallel_matrix_pooling.cpp`  
   Main MPI program implementing distributed matrix processing and pooling.
 
 - `Matrix.h` / `Matrix.cpp`  
